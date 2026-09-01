@@ -922,7 +922,7 @@ img {
 /* Footer columns – left-aligned on tablet and desktop */
 @media (min-width: 768px) {
     footer .col-12 {
-        text-align: left !important;
+        text-align: start !important;
     }
 
     footer .col-12 .d-flex.gap-3,
@@ -931,7 +931,7 @@ img {
     }
 
     .footer-contact-list li span {
-        text-align: left !important;
+        text-align: start !important;
     }
 }
 
@@ -950,17 +950,17 @@ img {
     }
 
     .footer-contact-list li span {
-        text-align: left !important;
+        text-align: start !important;
     }
 
     .footer-contact-list {
         display: inline-block;
-        text-align: left;
+        text-align: start;
         /* Keep the actual text block left-aligned internally if needed, but the container is centered */
     }
 
     .footer-contact-list .d-flex {
-        text-align: left;
+        text-align: start;
     }
 }
 
@@ -1028,4 +1028,8 @@ footer a.text-muted:hover {
 [data-theme="dark"] .accordion-body {
     background-color: var(--bg-card) !important;
     color: var(--text-muted) !important;
+}
+
+[data-theme="dark"] .theme-invert {
+    filter: invert(1);
 }
