@@ -67,6 +67,10 @@
     --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.4);
 }
 
+[data-theme="dark"] .dark-text-white {
+    color: var(--white) !important;
+}
+
 /* Navbar in Dark Mode */
 [data-theme="dark"] .navbar .nav-link,
 [data-theme="dark"] .navbar .navbar-brand span,
